@@ -148,4 +148,8 @@ Ce TP permet de comprendre l’importance de :
 - la vérification des interactions entre composants
 - l’utilisation des mocks pour des tests fiables
 
+<<<<<<< HEAD
 Il constitue une base essentielle pour développer des applications robustes et bien testées.
+=======
+Il constitue une base essentielle pour développer des applications robustes et bien testées.
+>>>>>>> 22049bd (Ajout de la suite du TP 3)
